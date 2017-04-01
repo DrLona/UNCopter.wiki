@@ -1,4 +1,4 @@
-#¡Bienvenidos a la wiki del Proyecto UNCopter!
+﻿#¡Bienvenidos a la wiki del Proyecto UNCopter!
 
 ##¿Quienes somos?
 
@@ -9,6 +9,7 @@ Somos un grupo de entusiastas del Departamento de Electrotecnia de la Facultad d
 
 `Esta wiki está en construcción....`
 
+Te hackeé la wiki :) Facu
 
 
 
