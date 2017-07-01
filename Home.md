@@ -9,7 +9,18 @@ Somos un grupo de entusiastas del Departamento de Electrotecnia de la Facultad d
 
 `Esta wiki está en construcción....`
 
-Te hackeé la wiki :) Facu
+..................................................
+01/07/17
+
+Links
+Configuración de Xbee   http://ardupilot.org/copter/docs/xbee-radios.html
+Configuración del drone:
+  Instalar firmware y configurar parámetros  https://www.youtube.com/watch?v=fCTkhlrJ-6Q
+  Calibrar drone                             https://www.youtube.com/watch?v=RFU8PhvLK_I
+
+
+Items
+*Para configurar se necesita cable micro USB más largo.
 
 
 
