@@ -17,7 +17,7 @@ Configuración de Xbee   http://ardupilot.org/copter/docs/xbee-radios.html
 Configuración del drone:
   Instalar firmware y configurar parámetros  https://www.youtube.com/watch?v=fCTkhlrJ-6Q
   Calibrar drone                             https://www.youtube.com/watch?v=RFU8PhvLK_I
-
+xbee+missionplanner:   http://ardupilot.org/copter/docs/common-telemetry-xbee.html
 
 Items
 *Para configurar se necesita cable micro USB más largo.
